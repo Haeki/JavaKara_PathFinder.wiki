@@ -28,4 +28,4 @@ The solution to fix this is to manipulate some code in the _javakara.jar_
   * decompile it (for example [here](http://www.javadecompilers.com/))
 2. modify the file and recompile it.
   * in the decompieled file change the modifier of the Java object to public.
-  * recompile the file using `javac -classpath path to the javakara.jar`
+  * recompile the file using `javac -classpath pathToThe/javakara.jar`

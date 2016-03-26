@@ -23,6 +23,6 @@ Since there is no function in kara to get the direction kara is facing it can ca
 The solution to fix this is to manipulate some code in the _javakara.jar_
 
 1. get the relevant file out of the _javakara.jar_.  
-* open the _javakara.jar_ with for example _7zip_.
-* go into the javakara diretory and copy the _JavaKaraProgram$JavaKara.class_ file
+  * open the _javakara.jar_ with for example _7zip_.
+  * go into the javakara diretory and copy the _JavaKaraProgram$JavaKara.class_ file
 2. haud

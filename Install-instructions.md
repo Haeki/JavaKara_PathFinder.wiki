@@ -19,4 +19,5 @@ You must save your program in the same directory as the _PathFinder_ source File
   
 **Advanced:**
 
-Since there is no function in kara to get the direction kara is facing it can cause some troubles if kara isn't facing in the right directon at the start.
+Since there is no function in kara to get the direction kara is facing it can cause some troubles if kara isn't facing in the right directon at the start.  
+The solution to fix this is to manipulate some code in the _javakara.jar_

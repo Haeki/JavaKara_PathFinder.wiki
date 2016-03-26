@@ -10,8 +10,8 @@ Open a labyrinth from the example world and enter the following code in the edit
 ` PathFinder pathFinder;`
 
   `public void myProgram() {`  
-      `pathFinder = new PathFinder(tools, world, kara);`  
-      `pathFinder.start();`  
+    `pathFinder = new PathFinder(tools, world, kara);`  
+    `pathFinder.start();`  
   `}`
 
 ***

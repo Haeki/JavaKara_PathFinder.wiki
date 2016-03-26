@@ -29,3 +29,5 @@ The solution to fix this is to manipulate some code in the _javakara.jar_
 2. modify the file and recompile it.
   * in the decompieled file change the modifier of the Java object to public.
   * recompile the file using `javac -classpath pathToThe/javakara.jar`
+3. put the new file back in the _javakara.jar_
+4. now you can use _PathFinderModded_ instead of _PathFinder_

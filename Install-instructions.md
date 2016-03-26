@@ -2,7 +2,7 @@
 
 **Simple:**
 
-Just download JavaKara from [here](http://www.swisseduc.ch/informatik/karatojava/javakara/).
+Just download JavaKara from [here](http://www.swisseduc.ch/informatik/karatojava/javakara/) and the [files](https://github.com/Haeki/JavaKara_PathFinder/archive/master.zip) from the repository.  
 Open a labyrinth from the example world and enter the following code in the editor:
 ***
 ` PathFinder pathFinder;`

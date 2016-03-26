@@ -12,4 +12,4 @@ Open a labyrinth from the example world and enter the following code in the edit
     `pathFinder.start();`  
   `}`
 ***
-You must save this in the same directory as the _PathFinder _source Files. 
+You must save this in the same directory as the _PathFinder_ source Files. 

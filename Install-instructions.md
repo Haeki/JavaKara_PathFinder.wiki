@@ -27,7 +27,8 @@ The solution to fix this is to manipulate some code in the _javakara.jar_
   * go into the javakara diretory and copy the _JavaKaraProgram$JavaKara.class_ file.
   * decompile it (for example [here](http://www.javadecompilers.com/))
 2. modify the file and recompile it.
-  * in the decompieled file search for `private Kara kara` and change `private` to `public`;.
-  * recompile the file using `javac -classpath pathToThe/javakara.jar pathToThe/ModifiedClass`
+  * in the decompieled file search for `private Kara kara` and change `private` to `public`.
+  * recompile the file using:
+   `javac -classpath pathToThe/javakara.jar pathToThe/ModifiedClass`
 3. put the new file back in the _javakara.jar_
 4. now you can use _PathFinderModded_ instead of _PathFinder_

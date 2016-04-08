@@ -29,7 +29,7 @@ There are some special things you can do:
 
 1. You can change the type of search algorithm.  
   * The function for that is `pathFinder.setSuchType(type);` and must be called before the algorithm.  
-  * The different types are: `PathFinderAlgo.SuchType.tiefenSuche`, `[...].breitenSuche`, `[...].dijkstraSuche` and `[...].aStarSuche`.
+  * The different types are: `PathFinderAlgo.SuchType.tiefenSuche`, `PathFinderAlgo.SuchType.breitenSuche`, `PathFinderAlgo.SuchType.dijkstraSuche` and `PathFinderAlgo.SuchType.aStarSuche`.
   * use Wikipedia to find out more about them.
 2. You can also mark the crossings with mushrooms:
   * The function for that is `pathFinder.markKreuzungen();`
